@@ -1,0 +1,5 @@
+{
+  "name": "HealthGrid",
+  "description": "An affordable, integrated digital solution for hospitals featuring self-registration, multi-tenant data isolation, and operational management.",
+  "requestFramePermissions": []
+}
